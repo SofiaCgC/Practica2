@@ -5,8 +5,8 @@ Proyecto de un juego de **Pinball 3D** desarrollado en Unreal Engine 5 utilizand
 ## Tabla de controles
 
 ### Controles del Pinball (`IMC_pinball`)
-| Input Action | Tecla | Botón Arcade | Mando XInput (Opcional) | Acción |
-| :--- | :--- | :--- | :--- | :--- |
+| Input Action | Tecla | Botón Arcade | 
+| :--- | :--- | :--- | 
 | `blipper_izqd` | Flecha Izquierda (`Left`)  | Activar flipper izquierdo |
 | `blipper_dcha` | Flecha Derecha (`Right`) | Activar flipper derecho |
 | `lanzador` | Flecha Arriba (`Up`)  | Impulsar lanzador |
