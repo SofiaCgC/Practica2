@@ -14,6 +14,7 @@ Proyecto de un juego de **Pinball 3D** desarrollado en Unreal Engine 5 utilizand
 
 ### Controles del personaje en el escenario (`FirstPerson`)
 | Input Action | Tecla | Acción |
+| :--- | :--- | :--- |
 | `IA_Move` | `W` / `A` / `S` / `D` | Moverse por el escenario Arcade |
 | `IA_Look` / `IA_MouseLook` | Ratón | Mover la cámara |
 | `IA_Jump` | `Espacio` | Saltar |
